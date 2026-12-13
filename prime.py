@@ -19,7 +19,14 @@ def is_prime(i):
 
 start = time.perf_counter()
 
-primes = [i for i in range(1000000) if is_prime(i)]
+primes = []
+
+
+for i in range(1000000):
+    if is_prime(i):
+        primes.append(i)
+        print(i, end="\r")
+
 
 end = time.perf_counter()
 
